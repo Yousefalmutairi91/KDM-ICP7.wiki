@@ -29,7 +29,6 @@
 
 ### 3. Report the triplets:
 
----
 #### SPARQL Query
 
 (1)
@@ -45,13 +44,10 @@
 ![](https://github.com/Yousefalmutairi91/KDM-ICP7/blob/main/Screenshots/VOWL1.png)
 
 
-![](https://github.com/Yousefalmutairi91/KDM-ICP7/blob/main/Screenshots/VOWL2.png)
-
-
 
 ## Video link
 
 
 
 ## Conclusion
-I did not face any difficult challenges while doing this ICP.
+I followed all the instructions and steps on the ppt file for lecture 7, and I did not face any difficult challenges while doing this ICP.
