@@ -41,7 +41,7 @@
 
 ## Display your ontology using VOWL
 
-![](https://github.com/Yousefalmutairi91/KDM-ICP7/blob/main/Screenshots/VOWL1.png)
+![](https://github.com/Yousefalmutairi91/KDM-ICP7/blob/main/Screenshots/VOWL.png)
 
 
 
