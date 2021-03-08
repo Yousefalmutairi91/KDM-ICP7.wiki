@@ -6,7 +6,7 @@ In this ICP we have to create an OWL Ontology using [Protégé tool](http://prot
 
 ---
 
-## Design/ implementation (include screenshots with explanations)
+**## Design/ implementation (include screenshots with explanations)**
 
 In the screenshot below, we can see the list of subclasses as well as the description of the Gender subclass.
 ![](https://github.com/Yousefalmutairi91/KDM-ICP7/blob/main/Screenshots/class_hierarchy.png)
