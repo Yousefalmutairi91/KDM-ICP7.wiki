@@ -37,6 +37,7 @@
 
 (2)
 ![](https://github.com/Yousefalmutairi91/KDM-ICP7/blob/main/Screenshots/sparql_query.png)
+
 ---
 
 ## Display your ontology using VOWL
@@ -46,7 +47,7 @@
 
 
 ## Video link
-
+[Video link](https://drive.google.com/file/d/1Zaaax6pgxh84qyL9ycNHhAdWyg335zuw/view?usp=sharing)
 
 
 ## Conclusion
